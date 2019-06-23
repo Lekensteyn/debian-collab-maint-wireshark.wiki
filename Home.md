@@ -14,6 +14,7 @@ git svn clone -s --rewrite-root=svn://svn.debian.org/svn/collab-maint svn://loca
 cd wireshark
 rm .git/refs/heads/master
 mv .git/refs/remotes/origin/* .git/refs/heads/
+git checkout trunk  # optional, but necessary if you want to inspect the local copy
 git push --mirror git@github.com:Lekensteyn/debian-collab-maint-wireshark.git
 killall svnserve
 ```
