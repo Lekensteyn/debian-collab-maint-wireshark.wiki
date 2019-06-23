@@ -21,3 +21,8 @@ killall svnserve
 Software used:
 - git 2.22.0
 - svn 1.12.0
+
+collab-maint.tar.xz is:
+- Last-Modified: Thu, 31 May 2018 20:16:56 GMT
+- Content-Length: 908093676
+- SHA256: 1abb986214d41802e75dc2e391fb1474c0cd4e8605acd4a80ae78bb707d1e732
